@@ -14,7 +14,7 @@
 ### 📌 BE 공통
 
 ### 👨‍💻 BE 개인 트러블슈팅
-- 🚀 [성현] - [RTR 도입기](./벌크-삭제-최적화.md)
+- 🚀 [성현] - [RTR 도입기](https://github.com/ICE-AdvICE/AdvICE_WebService/wiki/RTR-%EB%8F%84%EC%9E%85%EA%B8%B0)
 
 
 ---
