@@ -24,7 +24,7 @@
 
 ### 🎨 FE (Frontend)
 #### 📌 FE 공통
-
+- 🚀 [준서] - [RTR 도입기](https://github.com/ICE-AdvICE/AdvICE_WebService/wiki/%5BFE:-RTR-%EB%8F%84%EC%9E%85%5D)
 
 #### 👨‍💻 FE 개인 트러블슈팅  
 
