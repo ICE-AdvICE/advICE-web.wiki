@@ -29,7 +29,7 @@
 
 
 #### 👨‍💻 FE 개인 트러블슈팅
-- 🗂️ [준서] - 
+- 🗂️ [준서] - [[FE: RTR 도입]](https://github.com/ICE-AdvICE/AdvICE_WebService/wiki/%5BFE:-RTR-%EB%8F%84%EC%9E%85%5D)
 ---
 
 ### 🌈 회의록
