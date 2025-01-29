@@ -1,1 +1,33 @@
-Welcome to the AdvICE_WebService wiki!
+# Welcome to the AdvICE_WebService wiki!
+
+## 🐥 소개
+- 👨‍👩‍👦‍👦 [팀원 소개](./팀원-소개.md)
+- 🔄 [서비스 흐름](./서비스-흐름.md)
+- 🛠 [기술 스택](./기술-스택.md)
+
+## 📜 규칙
+- ⚖️ [그라운드 룰](./그라운드-룰.md)
+- 🤝 [협업 전략](./협업-전략.md)
+
+## 🛠 기술적 도전
+
+### 🔥 BE (Backend)
+#### 📌 BE 공통
+- 🚀 [공통] - [복합키 인덱스 최적화](https://github.com/ICE-AdvICE/AdvICE_WebService/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%EB%B3%B5%ED%95%A9%ED%82%A4-%EC%9D%B8%EB%8D%B1%EC%8A%A4-%EC%B5%9C%EC%A0%81%ED%99%94)
+
+#### 👨‍💻 BE 개인 트러블슈팅
+- 🚀 [성현] - [RTR 도입기](https://github.com/ICE-AdvICE/AdvICE_WebService/wiki/RTR-%EB%8F%84%EC%9E%85%EA%B8%B0)
+
+
+---
+
+### 🎨 FE (Frontend)
+#### 📌 FE 공통
+
+
+#### 👨‍💻 FE 개인 트러블슈팅
+
+---
+
+### 🌈 회의록
+- 업데이트 예정
