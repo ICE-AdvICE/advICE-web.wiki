@@ -27,6 +27,15 @@
 - **활동 감지 기반 토큰 갱신**: 사용자의 활동 여부에 따라 Access Token 만료 시간을 연장하는 방식 적용
 - **세션 유지 전략 변경**: 기존 1시간 단위 일괄 만료 정책을 **Sliding Expiration(사용자 활동 시 갱신) 방식**으로 개선.
 
+**RT를 JSON Body로 전달하지 않고 Cookie로 전달**
+
+- Refresh Token은 재로그인을 위해 유효기간을 길게 설정한 토큰.
+- 이러한 RT는 긴 만료 기간을 갖기에 서버-클라의 전달 간에 안정성이 요구.
+- Cookie를 이용한 전달로 결정
+    - Secure & HttpOnly
+    - SameSite=Strict
+    - Domain
+
 ## 🎯 **적용 결과**
 
 - **UX** 개선 및 **사용자 불편 감소**
@@ -264,3 +273,33 @@ public ResponseEntity<? super LogoutResponseDto> logout(String email) {
 
 ### 로그아웃
 <img width="1290" alt="image (10)" src="https://github.com/user-attachments/assets/622a8acb-a661-441a-b6ed-a85fd426f2e8" />
+
+## HTTP Body로 RT를 전달하는 문제
+
+---
+
+### **⚠️** 문제상황
+
+- JSON 바디에 Refresh Token(RT)을 포함하면 보안적으로 여러 가지 취약점이 발생 가능.
+- Cross-Site Scripting 혹은 Cross-Site Request Forgery의 위험성에 노출 될 수 있다.
+- RT는 긴 만료 기간을 갖기에 유출될 경우 AT보다 위험성이 크다.
+
+### ✅ 해결 방법
+
+- 쿠키를 사용하여 Refresh Token을 전달.
+    - Secure & HttpOnly
+    - SameSite=Strict
+    - Domain
+
+Cookie를 이용한 전달로 수정
+
+```java
+ResponseCookie refreshTokenCookie = ResponseCookie.from("refresh_token", dto.getRefreshToken())
+    .httpOnly(true)   // JavaScript에서 접근 불가 (XSS 방어)
+    .secure(false)     // 배포 시 true로 변경 예정, HTTPS 환경에서만 사용 가능
+    .sameSite("Strict") // CSRF 방어
+    .path("api/v1/auth/refresh") // 특정 경로에서만 접근 가능
+    .maxAge(Duration.ofDays(7)) // 7일간 유지
+    .build();
+response.addHeader(HttpHeaders.SET_COOKIE, refreshTokenCookie.toString());
+```
