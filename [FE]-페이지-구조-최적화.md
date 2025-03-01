@@ -1,6 +1,6 @@
 ## **⚠️** 기존 레이어별 패키지 구조의 단점
 기존 레이어별 패키지 구조
-<pre><code>icebreaker
+<pre><code> 
 ├── apis/
 │   ├── codingzone-api.js
 │   ├── index.js
