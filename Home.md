@@ -26,7 +26,7 @@
 
 ### 🎨 FE (Frontend)
 #### 📌 FE 공통
-- 🗂️ [공통] - [FSD 아키텍처 도입]
+- 🗂️ [공통]  - [패키지 구조 최적화](https://github.com/ICE-AdvICE/AdvICE_WebService/wiki/%5BFE%5D-%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B5%AC%EC%A1%B0-%EC%B5%9C%EC%A0%81%ED%99%94)
 
 
 #### 👨‍💻 FE 개인 트러블슈팅
