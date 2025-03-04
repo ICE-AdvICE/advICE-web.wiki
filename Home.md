@@ -31,7 +31,7 @@
 
 #### 👨‍💻 FE 개인 트러블슈팅
 - 🗂️ [준서] - [RTR 도입기](https://github.com/ICE-AdvICE/AdvICE_WebService/wiki/%5BRTR-%EB%8F%84%EC%9E%85%EA%B8%B0%5D)
----
+- 🤘 [진우] - [토큰 갱신 로직 최적화](https://github.com/ICE-AdvICE/AdvICE_WebService/wiki/%ED%86%A0%ED%81%B0-%EA%B0%B1%EC%8B%A0-%EB%A1%9C%EC%A7%81-%EC%B5%9C%EC%A0%81%ED%99%94:-%EC%A4%91%EB%B3%B5-%EC%9A%94%EC%B2%AD-%EB%B0%A9%EC%A7%80-%EB%B0%8F-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0)
 
 ### 🌈 회의록
 - 업데이트 예정
