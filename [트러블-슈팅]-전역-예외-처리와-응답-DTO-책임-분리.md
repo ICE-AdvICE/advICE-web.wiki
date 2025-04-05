@@ -45,7 +45,7 @@ public class UserController {
 
 #### 비즈니스 로직
 
-```
+```java
 @Service
 @RequiredArgsConstructor
 public class UserServiceImplement implements UserService {
@@ -93,7 +93,7 @@ public class UserServiceImplement implements UserService {
 
 #### 응답 DTO
 
-```
+```java
 @Getter
 public class GetSignInUserResponseDto extends ResponseDto {
     private String email;
@@ -151,7 +151,7 @@ DTO는 레이어 간의 전송 객체입니다. 값을 전달하기 위해서 �
 
 #### 커스텀 예외 코드 구현
 
-```
+```java
 package com.icehufs.icebreaker.exception;
 
 import lombok.Getter;
@@ -173,7 +173,7 @@ public class BusinessException extends RuntimeException {
 
 공통 응답 DTO 구현
 
-```
+```java
 package com.icehufs.icebreaker.util;
 
 import lombok.Getter;
@@ -236,7 +236,7 @@ try - cathch를 통해서 DB 관련 에러를 처리하고 있습니다. 그러�
 
 #### 해결방법
 
-```
+```java
 @Slf4j
 @RestControllerAdvice
 public class GlobalExceptionHandler {
@@ -286,7 +286,7 @@ public class GlobalExceptionHandler {
 
 #### 빈 메서드를 활용한 스프링 컨테이너 관리로 수정
 
-```
+```java
 @RequiredArgsConstructor
 public class WebSecurityConfig {
 	// .. 다른 코드
@@ -302,7 +302,7 @@ public class WebSecurityConfig {
 
 #### 자동 주입된 PasswordEncoder
 
-```
+```java
 @Service
 @RequiredArgsConstructor
 public class UserServiceImplement implements UserService {
@@ -321,7 +321,7 @@ public class UserServiceImplement implements UserService {
 
 #### 컨트롤러
 
-```
+```java
 @RestController
 @RequestMapping("/**/**")
 @RequiredArgsConstructor
@@ -348,7 +348,7 @@ public class UserController {
 
 #### 비즈니스 로직
 
-```
+```java
 @Service
 @RequiredArgsConstructor
 public class UserServiceImplement implements UserService {
@@ -382,7 +382,7 @@ public class UserServiceImplement implements UserService {
 
 #### 데이터를 전달해야하는 API의 응답 DTO
 
-```
+```java
 public record GetSignInUserResponseDto(String email,String studentNum, String name) {}
 ```
 
