@@ -16,7 +16,7 @@ Ice Advice 프로젝트는 제가 처음으로 백엔드 개발자로 협업을 
 
 #### 컨트롤러
 
-```
+```java
 @RestController
 @RequestMapping("/**/**")
 @RequiredArgsConstructor
