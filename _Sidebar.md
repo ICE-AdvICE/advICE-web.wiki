@@ -14,6 +14,7 @@
 
 #### 👨‍💻 BE 개인 트러블슈팅
 - 🚀 [성현] - [RTR 인증 시스템 구축](https://github.com/ICE-AdvICE/AdvICE_WebService/wiki/RTR-%EB%8F%84%EC%9E%85%EA%B8%B0)
+- 🚀 [성현] - [전역 예외 처리와 응답 DTO 책임 분리]()
 
 
 ### 🎨 FE (Frontend)
