@@ -77,7 +77,7 @@
 
 ---
 
-## 통신 흐름 (Mermaid Live)
+## 통신 흐름 
 
 ```mermaid
 sequenceDiagram
