@@ -21,10 +21,11 @@
 ### 🎨 FE (Frontend)
 #### 📌 FE 공통
 - 🗂️ [공통]  - [패키지 구조 최적화](https://github.com/ICE-AdvICE/AdvICE_WebService/wiki/%5BFE%5D-%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B5%AC%EC%A1%B0-%EC%B5%9C%EC%A0%81%ED%99%94)
+- 🚀 [공통]  - [토큰 갱신 로직 최적화](https://github.com/ICE-AdvICE/advICE-web/wiki/%ED%86%A0%ED%81%B0-%EA%B0%B1%EC%8B%A0-%EB%A1%9C%EC%A7%81-%EC%B5%9C%EC%A0%81%ED%99%94:-Access-Token-%EB%A7%8C%EB%A3%8C-%EC%8B%9C-%EB%8F%99%EC%8B%9C-Refresh-%EC%9A%94%EC%B2%AD-%EB%AC%B8%EC%A0%9C-%EA%B0%9C%EC%84%A0)
 - 🚀 [준서] - [PWA(Progressive Web App) 도입](https://github.com/ICE-AdvICE/advICE-web/wiki/PWA(Progressive-Web-App)-%EB%8F%84%EC%9E%85)
 
 
 
 #### 👨‍💻 FE 개인 트러블슈팅
 - 🗂️ [준서] - [RTR 도입기](https://github.com/ICE-AdvICE/AdvICE_WebService/wiki/%5BRTR-%EB%8F%84%EC%9E%85%EA%B8%B0%5D)
-- 🤘 [진우] - [토큰 갱신 로직 최적화](https://github.com/ICE-AdvICE/AdvICE_WebService/wiki/%ED%86%A0%ED%81%B0-%EA%B0%B1%EC%8B%A0-%EB%A1%9C%EC%A7%81-%EC%B5%9C%EC%A0%81%ED%99%94:-%EC%A4%91%EB%B3%B5-%EC%9A%94%EC%B2%AD-%EB%B0%A9%EC%A7%80-%EB%B0%8F-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0)
+
